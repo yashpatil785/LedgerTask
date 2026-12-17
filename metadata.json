@@ -1,0 +1,6 @@
+{
+  "name": "LedgerTask",
+  "description": "A focused personal task manager with private per-user workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
